@@ -1,0 +1,12 @@
+This code is available for non-commercial research purposes only.
+
+Parts of this implementation are adapted from CrossMPT by Seong-Joon Park,
+POSTECH Information and Intelligence Lab:
+https://github.com/iil-postech/crossmpt
+The upstream code retains its original attribution and usage restrictions.
+
+The parity-check matrices are from the Database of Channel Codes and ML
+Simulation Results (https://www.rptu.de/channel-codes). Their original source
+terms continue to apply.
+
+The code is provided as is, without warranty of any kind.
